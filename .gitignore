@@ -45,3 +45,7 @@ data/leaderboard/
 tmp/
 node_modules/
 docs/COSTS.md
+
+# Baked TfL bus stop sequences + timetables (scripts/bake-bus-schedule.mjs; ~30 MB, mirrored to ~/bus-archive)
+data/**/bus-schedule/
+data/bus-schedule/
